@@ -124,7 +124,7 @@
     <div class="focus-grid"><div class="focus"><h3>Streaming data platforms</h3><p>Spark Structured Streaming and Kafka pipelines that are config-driven, tested and production-shaped, the way I&#x27;ve run them for travel and card payments at scale.</p></div><div class="focus"><h3>Data quality &amp; reliability</h3><p>Great Expectations, quarantine streams, SLA-bound pipelines and on-call that starts with context, not from zero.</p></div><div class="focus"><h3>Agentic AI in production</h3><p>Agents that act on real platforms safely: n8n and Claude over MCP tools, grounded in deterministic analysis, bounded by guardrails in code and approved by a person before anything changes.</p></div></div>
 
     <h2>Active projects</h2>
-    <p class="section-note">7 public repositories I've committed to in the last 30 days. This list updates itself daily.</p>
+    <p class="section-note">3 public repositories I've committed to in the last 30 days. This list updates itself daily.</p>
     <section class="projects">
       <article class="card">
         <header>
@@ -162,54 +162,6 @@
           <span class="card-links"><a href="https://satyaprakashdwivedi.github.io/ai-integrations-health/">Live dashboard →</a> · <a href="https://github.com/satyaprakashdwivedi/ai-integrations-health">View on GitHub →</a></span>
         </footer>
       </article>
-      <article class="card">
-        <header>
-          <h3><a href="https://github.com/satyaprakashdwivedi/spark-streaming-pipeline-py">Spark Streaming Pipelines: PySpark</a></h3>
-        </header>
-        <p class="summary">Config-driven Spark Structured Streaming for Python teams. Describe source, transforms and sinks in YAML; it wires and runs the streaming queries.</p>
-        <ul class="highlights"><li>Real Great Expectations validation on every micro-batch, including table-level checks</li><li>Row-level quality rules with a quarantine stream that records why each row failed</li><li>dbt models as streaming business rules; pandas UDFs and plain Python functions as steps</li><li>Runs via spark-submit, Databricks or Kubernetes · 45 tests in CI</li></ul>
-        <div class="tags"><span class="tag">PySpark</span><span class="tag">Kafka</span><span class="tag">Great Expectations</span><span class="tag">dbt</span><span class="tag">pandas UDF</span></div>
-        <footer>
-          <span>2 commits in the last 30 days · last 17 Nov 2026</span>
-          <span class="card-links"><a href="https://github.com/satyaprakashdwivedi/spark-streaming-pipeline-py">View on GitHub →</a></span>
-        </footer>
-      </article>
-      <article class="card">
-        <header>
-          <h3><a href="https://github.com/satyaprakashdwivedi/spark-streaming-pipeline">Spark Streaming Pipelines: Java</a></h3>
-        </header>
-        <p class="summary">The JVM version of the same idea: one small jar for spark-submit, pipelines defined in HOCON, same step types and options as the PySpark twin.</p>
-        <ul class="highlights"><li>Kafka, file and JDBC sources and sinks; JSON, SQL, lookup-join, watermark and dedup transforms</li><li>Data quality with Great Expectations suite import; dbt models compiled and run in the stream</li><li>A Claude skill that builds a pipeline from just source, rules and sink</li><li>Spark 3.5 · Java 11/17 · 31 tests + CI</li></ul>
-        <div class="tags"><span class="tag">Java</span><span class="tag">Spark 3.5</span><span class="tag">Kafka</span><span class="tag">dbt</span><span class="tag">Claude skill</span></div>
-        <footer>
-          <span>3 commits in the last 30 days · last 17 Nov 2026</span>
-          <span class="card-links"><a href="https://github.com/satyaprakashdwivedi/spark-streaming-pipeline">View on GitHub →</a></span>
-        </footer>
-      </article>
-      <article class="card">
-        <header>
-          <h3><a href="https://github.com/satyaprakashdwivedi/ai-engineering-portfolio">AI Engineering Portfolio</a></h3><span class="status">In progress</span>
-        </header>
-        <p class="summary">A 16-week hands-on program: classical ML, deep learning, RAG, tool calling and MCP, LangGraph agents, multi-agent systems, fine-tuning and LLMOps, each as a measured module.</p>
-        <ul class="highlights"><li>Built as tech lead directing a team of AI coding agents (Claude Code subagents + AI PR review)</li><li>Hybrid model routing: Claude API plus local models via Ollama</li></ul>
-        <div class="tags"><span class="tag">ML</span><span class="tag">RAG</span><span class="tag">LangGraph</span><span class="tag">MCP</span><span class="tag">LLMOps</span></div>
-        <footer>
-          <span>1 commit in the last 30 days · last 17 Nov 2026</span>
-          <span class="card-links"><a href="https://github.com/satyaprakashdwivedi/ai-engineering-portfolio">View on GitHub →</a></span>
-        </footer>
-      </article>
-      <article class="card">
-        <header>
-          <h3><a href="https://github.com/satyaprakashdwivedi/capstone-data-platform-copilot">Data Platform Copilot</a></h3><span class="status">In progress</span>
-        </header>
-        <p class="summary">Capstone: a multi-agent LangGraph system for data platform teams that answers data questions, checks data quality, triages pipeline incidents and finds runbook answers, with human approval before actions.</p>
-        <ul class="highlights"><li>Supervisor, NL→SQL, data-quality, runbook-RAG and incident-triage agents</li><li>Designed to be cost-aware, evaluated and observable</li></ul>
-        <div class="tags"><span class="tag">LangGraph</span><span class="tag">Multi-agent</span><span class="tag">RAG</span><span class="tag">Data quality</span></div>
-        <footer>
-          <span>1 commit in the last 30 days · last 17 Nov 2026</span>
-          <span class="card-links"><a href="https://github.com/satyaprakashdwivedi/capstone-data-platform-copilot">View on GitHub →</a></span>
-        </footer>
-      </article>
     </section>
 
     <h2>What I've built</h2>
@@ -217,7 +169,7 @@
     <ul class="built"><li><strong>Loyalty data platform</strong> 250+ Airflow pipelines, batch and streaming, with AI agents that fix vulnerabilities and tune Spark.</li><li><strong>Enterprise data platform from zero</strong> Built ground-up for a whole company, with cataloguing and lineage across every business domain.</li><li><strong>DataOps ingestion platform</strong> Cloud-native on NiFi and Databricks; data onboarding cut from 7 days to 4 hours.</li><li><strong>Real-time ML feature pipelines</strong> Spark Structured Streaming feeding ML models at 50–500 ms SLAs.</li><li><strong>Regulatory reporting pipelines</strong> Daily reports to global regulators, run under a zero-miss mandate.</li></ul>
 
     <footer class="page-footer">
-      Built from the GitHub API · updated 17 Dec 2026 · <a href="https://github.com/satyaprakashdwivedi">github.com/satyaprakashdwivedi</a>
+      Built from the GitHub API · updated 18 Dec 2026 · <a href="https://github.com/satyaprakashdwivedi">github.com/satyaprakashdwivedi</a>
     </footer>
   </main>
 </body>
