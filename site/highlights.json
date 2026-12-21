@@ -48,9 +48,28 @@
     "Satya Prakash Dwivedi"
   ],
   "projects": {
+    "spend-forecast-kit": {
+      "title": "Spend Forecast Kit: FP&A for any spend",
+      "order": 1,
+      "summary": "A config-driven FP&A model: marketing, loyalty points, payroll, cloud, contracts or travel are each a few lines of YAML naming the line's driver. It forecasts, explains budget variances and checks the numbers before a pack goes out.",
+      "highlights": [
+        "Driver-based forecasts (revenue, units × rate, usage × price, headcount × cost, contracts), each backtested against a statistical benchmark",
+        "Budget vs actual split into volume, rate and timing that add up exactly, plus a latest estimate for the year",
+        "Scenarios that flow through every line on a driver, and accrual roll-forwards for liabilities like loyalty points",
+        "Validation checks block a pack with broken totals or roll-forwards; runs on pandas or across 200 cost centres on Spark in under 30 s, with a Claude skill on top"
+      ],
+      "tags": [
+        "FP&A",
+        "Forecasting",
+        "Python",
+        "PySpark",
+        "Claude skill"
+      ],
+      "link": "https://satyaprakashdwivedi.github.io/spend-forecast-kit/"
+    },
     "data-platform-ops-agent": {
       "title": "Data Platform Ops Agent: n8n + Claude + MCP",
-      "order": 1,
+      "order": 2,
       "summary": "Agentic on-call for a data platform: n8n orchestrates a Claude agent whose MCP tools wrap the Spark optimizer and data quality checks. It diagnoses failures, proposes a fix and opens the PR once a person approves.",
       "highlights": [
         "The LLM never does the maths: deterministic analyzers give the numbers, the agent reasons over them",
@@ -69,7 +88,7 @@
     },
     "mongodb-query-advisor": {
       "title": "MongoDB Query Advisor: Claude Skill",
-      "order": 2,
+      "order": 3,
       "summary": "Reads MongoDB explain plans, slow query logs, index stats and Atlas Vector Search pipelines, then says what is slow, why, and which indexes to create, hide or drop.",
       "highlights": [
         "Catches collection scans, ESR-order mistakes, unindexed $lookup, deep skips and vector-search post-filters",
@@ -86,7 +105,7 @@
     },
     "ai-integrations-health": {
       "title": "AI Integrations Health: MongoDB × AI frameworks",
-      "order": 3,
+      "order": 4,
       "summary": "A nightly safety net for MongoDB's AI framework integrations (LangChain, LangGraph, LlamaIndex, LangChain.js, Mastra), published as a live dashboard.",
       "highlights": [
         "Contract tests at the latest and previous release lines × driver versions, against MongoDB Atlas Local with Vector Search",
@@ -107,7 +126,7 @@
     },
     "spark-streaming-pipeline-py": {
       "title": "Spark Streaming Pipelines: PySpark",
-      "order": 4,
+      "order": 5,
       "summary": "Config-driven Spark Structured Streaming for Python teams. Describe source, transforms and sinks in YAML; it wires and runs the streaming queries.",
       "highlights": [
         "Real Great Expectations validation on every micro-batch, including table-level checks",
@@ -125,7 +144,7 @@
     },
     "spark-streaming-pipeline": {
       "title": "Spark Streaming Pipelines: Java",
-      "order": 5,
+      "order": 6,
       "summary": "The JVM version of the same idea: one small jar for spark-submit, pipelines defined in HOCON, same step types and options as the PySpark twin.",
       "highlights": [
         "Kafka, file and JDBC sources and sinks; JSON, SQL, lookup-join, watermark and dedup transforms",
@@ -143,7 +162,7 @@
     },
     "spark-optimizer-skill": {
       "title": "Spark Optimizer: Claude Skill",
-      "order": 6,
+      "order": 7,
       "summary": "Open-source version of the Spark optimiser I built at work, where it cut Spark compute cost 30%. Point it at Spark event and executor logs; it measures what went wrong and recommends a conflict-free config.",
       "highlights": [
         "Detects skew, spill, GC pressure, wrongly sized shuffle partitions, idle executors",
@@ -160,7 +179,7 @@
     },
     "ai-engineering-portfolio": {
       "title": "AI Engineering Portfolio",
-      "order": 7,
+      "order": 8,
       "status": "In progress",
       "summary": "A 16-week hands-on program: classical ML, deep learning, RAG, tool calling and MCP, LangGraph agents, multi-agent systems, fine-tuning and LLMOps, each as a measured module.",
       "highlights": [
@@ -177,7 +196,7 @@
     },
     "capstone-data-platform-copilot": {
       "title": "Data Platform Copilot",
-      "order": 8,
+      "order": 9,
       "status": "In progress",
       "summary": "Capstone: a multi-agent LangGraph system for data platform teams that answers data questions, checks data quality, triages pipeline incidents and finds runbook answers, with human approval before actions.",
       "highlights": [
